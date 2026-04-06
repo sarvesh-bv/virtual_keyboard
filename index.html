@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multilingual Virtual Keyboard</title>
+
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/simple-keyboard@latest/build/css/index.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Desktop Multilingual Virtual Keyboard</h2>
+
+  <div class="controls">
+    <select id="language" onchange="changeKeyboardLayout(this.value)">
+  <option value="english">English</option>
+  <option value="tamil">Tamil</option>
+  <option value="hindi">Hindi</option>
+</select>
+
+  </div>
+
+  <textarea id="output" placeholder="Type here..."></textarea>
+<div id="keyboard-wrapper">
+  <div class="keyboard-drag-handle">⇕ Drag Keyboard</div>
+  <div class="simple-keyboard"></div>
+</div>
+
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/simple-keyboard@latest/build/index.js"></script>
+<script src="js/layouts.js"></script>
+<script src="js/phonetic.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/languageManager.js"></script>
+
+</body>
+</html>
